@@ -1,0 +1,4 @@
+.env
+chat_sessions/
+__pycache__/
+*.pyc
